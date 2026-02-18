@@ -1,0 +1,22 @@
+.list {
+  display: flex;
+  margin: 10px;
+  margin-left: 15px;
+  margin-right: 20px;
+}
+.tab-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+.nav-para {
+  color: #ffffff;
+  font-size: 22px;
+}
+.active-tab {
+  border-bottom: 1px solid #fec653;
+}
+.tab {
+  color: #fec653;
+}

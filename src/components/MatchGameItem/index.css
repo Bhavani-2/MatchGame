@@ -1,0 +1,14 @@
+.match-list {
+  list-style-type: none;
+}
+.button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  margin: 5px;
+}
+.thmb-img {
+  height: 150px;
+  width: 150px;
+}
